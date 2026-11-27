@@ -1,0 +1,59 @@
+{
+  "name": "dsh-token-attribution",
+  "version": "0.1.0",
+  "description": "Per-turn token attribution for DeepSeek Harness: reads DSH session logs and shows which turn (and step) spent the tokens. Complements cross-session dashboards.",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "cordis",
+    "token",
+    "usage",
+    "attribution",
+    "cost",
+    "session"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "dsh-token-report": "bin/dsh-token-report.mjs"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./lib/report": "./lib/report.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "lib/report.js",
+    "bin/dsh-token-report.mjs",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hoholi-668/dsh-token-attribution.git"
+  },
+  "homepage": "https://github.com/hoholi-668/dsh-token-attribution#readme",
+  "bugs": {
+    "url": "https://github.com/hoholi-668/dsh-token-attribution/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=20",
+    "dsh": ">=0.2.1-rc.3 <0.3.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  }
+}

@@ -1,0 +1,8 @@
+# dsh-token-attribution — 定时把「今天最贵的几轮」写进日志
+# 只读会话日志，不修改任何状态。
+- insert:
+    - id: dsh-token-attribution
+      name: 'dsh-token-attribution'
+      config:
+        intervalMin: 30
+        topN: 3
